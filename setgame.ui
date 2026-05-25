@@ -1,0 +1,442 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>setgame</class>
+ <widget class="QWidget" name="setgame">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1103</width>
+    <height>573</height>
+   </rect>
+  </property>
+  <property name="sizePolicy">
+   <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
+    <horstretch>0</horstretch>
+    <verstretch>0</verstretch>
+   </sizepolicy>
+  </property>
+  <property name="windowTitle">
+   <string>Cosmic Cat Combat Leaderboard</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QWidget#setgame {
+    background-color: #050014;
+    background-image: url(:/catpics/vaporbg.png);
+    color: #f8f4ff;
+}
+
+QLabel#arcadeTitle {
+    color: #ffe95c;
+    font-family: &quot;Courier New&quot;;
+    font-size: 36px;
+    font-weight: 900;
+}
+
+QLabel#currentDate,
+QLabel#playerName {
+    color: #62f7ff;
+    font-family: &quot;Courier New&quot;;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+QLabel#birthdayMessage {
+    color: #ff5bd8;
+    font-family: &quot;Courier New&quot;;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+QLabel#playerHighScore {
+    color: #ff5bd8;
+    font-family: &quot;Courier New&quot;;
+    font-size: 18px;
+    font-weight: 800;
+}
+
+QLabel#highestScoreLabel {
+    color: #ffffff;
+    background-color: rgba(5, 0, 20, 205);
+    border: 3px solid #ffe95c;
+    border-radius: 6px;
+    font-family: &quot;Courier New&quot;;
+    font-size: 24px;
+    font-weight: 900;
+    padding: 10px 18px;
+}
+
+QLabel#playerAvatar {
+    background-color: rgba(5, 0, 20, 210);
+    border: 3px solid #62f7ff;
+    border-radius: 8px;
+    padding: 6px;
+}
+
+QFrame#leaderboardFrame {
+    background-color: rgba(5, 0, 20, 225);
+    border: 4px solid #62f7ff;
+    border-radius: 8px;
+}
+
+QLabel#scoreboardLabel {
+    color: #ffe95c;
+    font-family: &quot;Courier New&quot;;
+    font-size: 22px;
+    font-weight: 900;
+}
+
+QTableWidget#playerHistory {
+    background-color: #09001f;
+    alternate-background-color: #15003a;
+    color: #ffffff;
+    border: 2px solid #ff5bd8;
+    gridline-color: #62f7ff;
+    selection-background-color: #ffe95c;
+    selection-color: #050014;
+    font-family: &quot;Courier New&quot;;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+QHeaderView::section {
+    background-color: #ff5bd8;
+    color: #050014;
+    border: 1px solid #ffe95c;
+    font-family: &quot;Courier New&quot;;
+    font-size: 18px;
+    font-weight: 900;
+    padding: 8px;
+}
+
+QPushButton {
+    background-color: #050014;
+    border: 3px solid #ffe95c;
+    border-radius: 6px;
+    color: #ffe95c;
+    font-family: &quot;Courier New&quot;;
+    font-size: 24px;
+    font-weight: 900;
+    min-height: 48px;
+    padding: 8px 30px;
+}
+
+QPushButton:hover {
+    background-color: #ff5bd8;
+    border-color: #62f7ff;
+    color: #050014;
+}
+
+QPushButton:pressed {
+    background-color: #ffe95c;
+    color: #050014;
+}</string>
+  </property>
+  <layout class="QVBoxLayout" name="screenLayout">
+   <property name="leftMargin">
+    <number>36</number>
+   </property>
+   <property name="topMargin">
+    <number>24</number>
+   </property>
+   <property name="rightMargin">
+    <number>36</number>
+   </property>
+   <property name="bottomMargin">
+    <number>24</number>
+   </property>
+   <property name="spacing">
+    <number>14</number>
+   </property>
+   <item>
+    <widget class="QLabel" name="arcadeTitle">
+     <property name="text">
+      <string>COSMIC CAT LEADERBOARD</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignmentFlag::AlignCenter</set>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="statusLayout">
+     <property name="spacing">
+      <number>16</number>
+     </property>
+     <item>
+      <widget class="QLabel" name="currentDate">
+       <property name="minimumSize">
+        <size>
+         <width>230</width>
+         <height>28</height>
+        </size>
+       </property>
+       <property name="text">
+        <string>Date</string>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignmentFlag::AlignCenter</set>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QLabel" name="playerName">
+       <property name="text">
+        <string>PLAYER ONE</string>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignmentFlag::AlignCenter</set>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QLabel" name="birthdayMessage">
+       <property name="minimumSize">
+        <size>
+         <width>230</width>
+         <height>28</height>
+        </size>
+       </property>
+       <property name="text">
+        <string/>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignmentFlag::AlignCenter</set>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item>
+    <widget class="QFrame" name="leaderboardFrame">
+     <property name="frameShape">
+      <enum>QFrame::Shape::StyledPanel</enum>
+     </property>
+     <property name="frameShadow">
+      <enum>QFrame::Shadow::Raised</enum>
+     </property>
+     <layout class="QVBoxLayout" name="leaderboardLayout">
+      <property name="leftMargin">
+       <number>24</number>
+      </property>
+      <property name="topMargin">
+       <number>20</number>
+      </property>
+      <property name="rightMargin">
+       <number>24</number>
+      </property>
+      <property name="bottomMargin">
+       <number>20</number>
+      </property>
+      <property name="spacing">
+       <number>14</number>
+      </property>
+      <item>
+       <layout class="QHBoxLayout" name="heroLayout">
+        <property name="spacing">
+         <number>20</number>
+        </property>
+        <item>
+         <spacer name="leftHeroSpacer">
+          <property name="orientation">
+           <enum>Qt::Orientation::Horizontal</enum>
+          </property>
+          <property name="sizeHint" stdset="0">
+           <size>
+            <width>80</width>
+            <height>20</height>
+           </size>
+          </property>
+         </spacer>
+        </item>
+        <item>
+         <widget class="QLabel" name="playerAvatar">
+          <property name="minimumSize">
+           <size>
+            <width>118</width>
+            <height>118</height>
+           </size>
+          </property>
+          <property name="maximumSize">
+           <size>
+            <width>118</width>
+            <height>118</height>
+           </size>
+          </property>
+          <property name="text">
+           <string/>
+          </property>
+          <property name="alignment">
+           <set>Qt::AlignmentFlag::AlignCenter</set>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <layout class="QVBoxLayout" name="scoreSummaryLayout">
+          <property name="spacing">
+           <number>8</number>
+          </property>
+          <item>
+           <widget class="QLabel" name="playerHighScore">
+            <property name="text">
+             <string>BEST TIME</string>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignmentFlag::AlignCenter</set>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QLabel" name="highestScoreLabel">
+            <property name="minimumSize">
+             <size>
+              <width>300</width>
+              <height>58</height>
+             </size>
+            </property>
+            <property name="text">
+             <string>00.00 SEC</string>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignmentFlag::AlignCenter</set>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <spacer name="rightHeroSpacer">
+          <property name="orientation">
+           <enum>Qt::Orientation::Horizontal</enum>
+          </property>
+          <property name="sizeHint" stdset="0">
+           <size>
+            <width>80</width>
+            <height>20</height>
+           </size>
+          </property>
+         </spacer>
+        </item>
+       </layout>
+      </item>
+      <item>
+       <widget class="QLabel" name="scoreboardLabel">
+        <property name="text">
+         <string>RECENT RUNS</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignmentFlag::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QTableWidget" name="playerHistory">
+        <property name="minimumSize">
+         <size>
+          <width>640</width>
+          <height>210</height>
+         </size>
+        </property>
+        <property name="alternatingRowColors">
+         <bool>true</bool>
+        </property>
+        <property name="selectionMode">
+         <enum>QAbstractItemView::SelectionMode::NoSelection</enum>
+        </property>
+        <property name="editTriggers">
+         <set>QAbstractItemView::EditTrigger::NoEditTriggers</set>
+        </property>
+        <property name="showGrid">
+         <bool>true</bool>
+        </property>
+        <property name="gridStyle">
+         <enum>Qt::PenStyle::SolidLine</enum>
+        </property>
+        <attribute name="horizontalHeaderVisible">
+         <bool>true</bool>
+        </attribute>
+        <attribute name="horizontalHeaderStretchLastSection">
+         <bool>true</bool>
+        </attribute>
+        <attribute name="verticalHeaderVisible">
+         <bool>false</bool>
+        </attribute>
+        <column>
+         <property name="text">
+          <string>PLAYER</string>
+         </property>
+        </column>
+        <column>
+         <property name="text">
+          <string>SCORE</string>
+         </property>
+        </column>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <layout class="QHBoxLayout" name="buttonLayout">
+     <property name="spacing">
+      <number>18</number>
+     </property>
+     <item>
+      <spacer name="leftButtonSpacer">
+       <property name="orientation">
+        <enum>Qt::Orientation::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>280</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+     <item>
+      <widget class="QPushButton" name="play">
+       <property name="minimumSize">
+        <size>
+         <width>170</width>
+         <height>58</height>
+        </size>
+       </property>
+       <property name="text">
+        <string>PLAY</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="exit">
+       <property name="minimumSize">
+        <size>
+         <width>170</width>
+         <height>58</height>
+        </size>
+       </property>
+       <property name="text">
+        <string>EXIT</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <spacer name="rightButtonSpacer">
+       <property name="orientation">
+        <enum>Qt::Orientation::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>280</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+    </layout>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

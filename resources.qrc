@@ -1,0 +1,33 @@
+<RCC>
+    <qresource prefix="/">
+        <file>assets/cat_open.png</file>
+        <file>assets/cat_closed.png</file>
+        <file>assets/background.png</file>
+        <file>assets/pop3.wav</file>
+        <file>assets/pew2.png</file>
+        <file>assets/larry.png</file>
+        <file>assets/heres_larry.wav</file>
+        <file>assets/pop_tap.wav</file>
+        <file>assets/evil_larry.png</file>
+        <file>assets/its_evil_larry.wav</file>
+        <file>assets/sweet_victory.png</file>
+        <file>assets/cateyes.png</file>
+        <file>assets/bgmusic.wav</file>
+        <file>assets/punch.wav</file>
+        <file>assets/defeat.wav</file>
+        <file>assets/victory.wav</file>
+        <file>catpics/angy_cat.jpg</file>
+        <file>catpics/csi_cat.jpeg</file>
+        <file>catpics/dinner_cat.jpg</file>
+        <file>catpics/huh_cat.jpg.jpeg</file>
+        <file>catpics/im_fine_cat.jpg.jpeg</file>
+        <file>catpics/lil_bean_cat.jpeg</file>
+        <file>catpics/man_cat.jpg</file>
+        <file>catpics/maxwell.jpg</file>
+        <file>catpics/panic_cat.jpeg</file>
+        <file>catpics/purple_login_bg.png</file>
+        <file>catpics/u_got_games_cat.jpg</file>
+        <file>catpics/vapor_signup_bg.png</file>
+        <file>catpics/vaporbg.png</file>
+    </qresource>
+</RCC>
